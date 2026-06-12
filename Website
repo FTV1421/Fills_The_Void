@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fills The Void | Punk Rock</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Oswald',sans-serif;
+    background:#0a0a0a;
+    color:#fff;
+    line-height:1.6;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,.95);
+    padding:15px;
+    z-index:1000;
+    border-bottom:2px solid #c40000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+nav a:hover{
+    color:#c40000;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+    url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:5rem;
+    letter-spacing:4px;
+}
+
+.hero p{
+    font-size:1.5rem;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#c40000;
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+section{
+    padding:100px 10%;
+}
+
+h2{
+    font-size:3rem;
+    margin-bottom:30px;
+    color:#c40000;
+    text-transform:uppercase;
+}
+
+.card{
+    background:#141414;
+    padding:25px;
+    margin-bottom:20px;
+    border-left:4px solid #c40000;
+}
+
+.music-grid,
+.video-grid,
+.merch-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.item{
+    background:#141414;
+    padding:20px;
+    text-align:center;
+    border:1px solid #333;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#000;
+    border-top:2px solid #c40000;
+}
+
+.contact-links a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.contact-links a:hover{
+    color:#c40000;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+h2{
+    font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#music">Music</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#merch">Merch</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+
+<h1>FILLS THE VOID</h1>
+
+<p>LOUD. FAST. NO APOLOGIES.</p>
+
+<div>
+<a class="btn" href="#music">LISTEN NOW</a>
+<a class="btn" href="#videos">WATCH VIDEOS</a>
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About</h2>
+
+<div class="card">
+<p>
+Fills The Void is a punk rock band built on raw energy,
+loud guitars, and the belief that music should hit hard
+and mean something.
+
+Born from late-night rehearsals, basement shows, and a
+love for classic and modern punk, Fills The Void brings
+high-energy performances and unapologetic attitude to
+every stage.
+
+Replace this section with your official band bio.
+</p>
+</div>
+
+</section>
+
+<section id="music">
+
+<h2>Music</h2>
+
+<div class="music-grid">
+
+<div class="item">
+<h3>Latest Single</h3>
+<p>Add Spotify embed here</p>
+</div>
+
+<div class="item">
+<h3>EP / Album</h3>
+<p>Add streaming links</p>
+</div>
+
+<div class="item">
+<h3>Discography</h3>
+<p>Coming Soon</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="videos">
+
+<h2>Videos</h2>
+
+<div class="video-grid">
+
+<div class="item">
+<h3>Official Music Video</h3>
+<p>Embed YouTube video here</p>
+</div>
+
+<div class="item">
+<h3>Live Performance</h3>
+<p>Embed YouTube video here</p>
+</div>
+
+<div class="item">
+<h3>Behind The Scenes</h3>
+<p>Embed YouTube video here</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="merch">
+
+<h2>Merch</h2>
+
+<div class="merch-grid">
+
+<div class="item">
+<h3>T-Shirts</h3>
+<p>Band Logo Tee</p>
+</div>
+
+<div class="item">
+<h3>Stickers</h3>
+<p>Punk Never Dies Pack</p>
+</div>
+
+<div class="item">
+<h3>Posters</h3>
+<p>Tour Posters</p>
+</div>
+
+<div class="item">
+<h3>Physical Music</h3>
+<p>CDs / Vinyl</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card contact-links">
+
+<p><strong>Instagram:</strong></p>
+
+<p>
+<a href="https://instagram.com/fills_the_void" target="_blank">
+@fills_the_void
+</a>
+</p>
+
+<br>
+
+<p><strong>Booking Email:</strong></p>
+
+<p>booking@fillsthevoid.com</p>
+
+<br>
+
+<p>
+Follow us for new music, show announcements,
+and merch drops.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>FILLS THE VOID</h3>
+
+<p>Punk Rock • Independent • DIY</p>
+
+<p>© 2026 Fills The Void</p>
+
+</footer>
+
+</body>
+</html>
